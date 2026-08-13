@@ -7,7 +7,8 @@ st.set_page_config(page_title="Firefighter Exam Practice", layout="centered")
 
 @st.cache_data
 def load_questions():
-    path = os.path.expanduser("~/Downloads/final_complete_firefighter_bank.json")
+    # Look for the file in the same directory as app.py
+    path = "final_complete_firefighter_bank.json"
     if os.path.exists(path):
         with open(path, "r") as f:
             return json.load(f)
